@@ -1,6 +1,6 @@
 # Hi I am Yash Diwan
 
-B.Tech CSE @ VIT Bhopal (GPA: 8.69)| AI Engineer | Data & Analytics
+B.Tech CSE @ VIT Bhopal (GPA: 8.73)| AI Engineer | Data & Analytics
 
 ## About Me
 
